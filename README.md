@@ -1,2 +1,7 @@
-# demo-mazzolini-propiedades
-Demo web para Mazzolini Propiedades — diseñada por eterlab.
+# Mazzolini Propiedades
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
